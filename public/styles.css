@@ -1,0 +1,11 @@
+ul {
+    list-style: none;
+}
+
+.newMessage, .backButton {
+    margin-left: 40px;
+}
+
+.postButton {
+    margin-top: 10px;
+}
